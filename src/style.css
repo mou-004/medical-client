@@ -1,3 +1,15 @@
+@media (max-width: 768px) {
+  .workspace-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .workspace-nav a {
+    white-space: nowrap;
+    padding: 12px 16px;
+  }
+}
 * {
     min-width: 0;
   }
