@@ -1,0 +1,553 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+/* 
+   Global Styles
+ */
+
+body {
+    font-family: Inter, system-ui, sans-serif !important;
+}
+
+body header {
+    padding: 12px max(24px, calc((100vw - 1280px) / 2));
+    min-height: 72px;
+    gap: 16px;
+}
+
+header .brand {
+    font-size: 22px;
+    white-space: nowrap;
+}
+
+header nav {
+    gap: 18px;
+}
+
+header nav a {
+    font-size: 14px;
+}
+
+body button,
+body .btn {
+    min-height: 44px;
+    padding: 10px 18px;
+    border-radius: 9px;
+}
+
+body input,
+body select {
+    min-height: 46px;
+    padding: 10px 13px;
+    font-size: 15px;
+}
+
+body main h1 {
+    font-size: clamp(30px, 3.2vw, 42px);
+    line-height: 1.15;
+}
+
+/* 
+   Home Page
+ */
+
+body .blue-home {
+    max-width: 1280px;
+    padding: 32px 24px 64px;
+    margin: auto;
+}
+
+.blue-home .blue-hero {
+    background: #e8f5f4;
+    color: #102b46;
+    min-height: 0;
+    border-radius: 20px;
+    overflow: hidden;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: stretch;
+}
+
+.blue-home .blue-copy {
+    padding: 48px 36px;
+}
+
+.blue-home .blue-copy h1 {
+    font-size: clamp(34px, 4.2vw, 58px);
+    line-height: 1.12;
+    margin: 18px 0;
+}
+
+.blue-home .blue-copy h1 em,
+.blue-home .blue-hero .blue-label {
+    color: #087e8b;
+}
+
+.blue-home .blue-copy p,
+.blue-home .blue-trust,
+.blue-home .blue-actions > a:not(.btn) {
+    color: #36566a;
+}
+
+.blue-home .blue-image {
+    height: auto;
+    min-height: 390px;
+}
+
+.blue-home .blue-image img {
+    object-position: center 22%;
+}
+
+.blue-home .blue-search {
+    margin: 20px 0 0;
+    width: 100%;
+    max-width: none;
+    box-shadow: none;
+    border: 1px solid #dce7eb;
+    padding: 14px 20px;
+}
+
+.blue-home .blue-search input {
+    min-height: 36px;
+}
+
+.blue-home .mc-stat-section {
+    margin: 24px 0 0;
+    padding: 28px;
+    background: transparent;
+    border: 1px solid #dce7eb;
+    border-radius: 16px;
+}
+
+.blue-home .blue-section {
+    padding: 48px 0;
+}
+
+.blue-home .blue-section h2,
+.blue-home .mc-stat-heading h2 {
+    font-size: clamp(25px, 3vw, 34px);
+}
+
+.blue-home .premium-benefits {
+    padding: 24px;
+    border-radius: 16px;
+}
+
+.blue-home .premium-benefits img {
+    border-radius: 12px;
+}
+
+/*
+   Account Page
+ */
+
+.account-page {
+    max-width: 1200px;
+    padding: 32px 24px 64px;
+}
+
+.account-page h1 {
+    margin: 18px 0 8px;
+}
+
+.account-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #087e8b;
+    font-size: 14px;
+}
+
+.account-layout {
+    display: grid;
+    grid-template-columns: minmax(230px, 300px) minmax(0, 1fr);
+    gap: 24px;
+    margin-top: 28px;
+    align-items: start;
+}
+
+.account-summary,
+.account-form {
+    background: white;
+    border: 1px solid #dce7eb;
+    border-radius: 16px;
+    padding: 28px;
+}
+
+.account-summary {
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.account-summary h2,
+.account-form h2 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.account-avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background: #e8f5f4;
+    color: #087e8b;
+    display: grid;
+    place-items: center;
+    margin: auto;
+    overflow: hidden;
+}
+
+.account-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.account-role {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #087e8b;
+    text-transform: capitalize;
+}
+
+.account-summary hr {
+    border: 0;
+    border-top: 1px solid #dce7eb;
+    margin: 24px 0;
+}
+
+.account-page .account-form {
+    max-width: none;
+    margin: 0;
+    display: grid;
+    gap: 24px;
+}
+
+.account-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.account-fields label {
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 0;
+}
+
+.account-fields label span {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.account-wide {
+    grid-column: 1 / -1;
+}
+
+.account-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    border-top: 1px solid #dce7eb;
+    padding-top: 20px;
+}
+
+/* 
+   Dark Mode
+*/
+
+.dark .account-summary,
+.dark .account-form,
+.dark .blue-home .mc-stat-section {
+    background: #192f42;
+    color: #e5f2f5;
+    border-color: #365064;
+}
+
+.dark .blue-home .blue-hero {
+    background: #192f42;
+    color: #e5f2f5;
+}
+
+.dark .blue-home .blue-copy p,
+.dark .blue-home .blue-trust,
+.dark .blue-home .blue-actions > a:not(.btn) {
+    color: #d1e3ed;
+}
+
+/* 
+   Dashboard
+ */
+
+.dashboard main h1 {
+    font-size: 36px;
+}
+
+.dashboard main form {
+    max-width: 760px;
+}
+
+.dashboard aside h3 {
+    text-transform: capitalize;
+}
+
+.dashboard .records article {
+    overflow-wrap: anywhere;
+}
+
+/* 
+   Page Intro
+ */
+
+.page-intro {
+    border-radius: 16px;
+    padding: 32px;
+}
+
+.page-intro h1 {
+    margin: 10px 0;
+}
+
+/* 
+   Doctor Details
+*/
+
+.doctor-detail .doctor-heading {
+    border-radius: 16px;
+}
+
+.doctor-detail form {
+    max-width: 100%;
+}
+
+
+@media (max-width: 900px) {
+    body header {
+        padding: 12px 20px;
+    }
+
+    body .blue-home {
+        padding: 20px 16px;
+    }
+
+    .blue-home .blue-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .blue-home .blue-copy {
+        padding: 32px 24px;
+    }
+
+    .blue-home .blue-image {
+        height: 320px;
+        min-height: 0;
+    }
+
+    .account-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .account-summary {
+        text-align: left;
+    }
+
+    .account-avatar {
+        margin: 0;
+    }
+
+    .blue-home .blue-section {
+        padding: 32px 0;
+    }
+}
+
+
+
+@media (max-width: 520px) {
+    .account-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .account-page .account-form,
+    .account-summary {
+        padding: 20px;
+    }
+
+    .blue-home .blue-search {
+        flex-wrap: wrap;
+    }
+
+    .blue-home .blue-search button {
+        width: 100%;
+    }
+
+    .blue-home .mc-stat-section {
+        padding: 16px;
+    }
+
+    .blue-home .blue-image {
+        height: 260px;
+    }
+
+    .blue-home .blue-copy {
+        padding: 24px 18px;
+    }
+}
+
+/*
+   Doctor Directory
+ */
+
+.directory {
+    max-width: 1280px;
+    padding: 32px 24px 64px;
+}
+
+.directory-intro {
+    margin-bottom: 28px;
+}
+
+.directory-intro h1 {
+    margin: 8px 0;
+}
+
+.directory-layout {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.directory-filters {
+    background: white;
+    border: 1px solid #dce7eb;
+    border-radius: 14px;
+    padding: 18px;
+    display: grid;
+    gap: 6px;
+}
+
+.directory-filters h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    margin: 0 0 12px;
+}
+
+.directory-filters button,
+.directory-count button {
+    background: transparent;
+    color: inherit;
+    text-align: left;
+    box-shadow: none;
+}
+
+.directory-filters button.selected,
+.directory-count button.selected {
+    background: #e8f5f4;
+    color: #087e8b;
+}
+
+.directory-toolbar {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.directory-toolbar label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    background: white;
+    border: 1px solid #dce7eb;
+    border-radius: 9px;
+    padding: 0 12px;
+}
+
+.directory-toolbar input {
+    border: 0;
+    background: transparent;
+    min-width: 0;
+}
+
+.directory-toolbar select {
+    width: auto;
+}
+
+.directory-count,
+.directory-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 16px 0;
+    gap: 12px;
+}
+
+.directory-count button {
+    padding: 8px 12px;
+}
+
+.directory-results .grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 16px;
+}
+
+.directory-table {
+    overflow: auto;
+    background: white;
+    border-radius: 12px;
+}
+
+.directory-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.directory-table th,
+.directory-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #dce7eb;
+    white-space: nowrap;
+}
+
+.dark .directory-filters,
+.dark .directory-toolbar label,
+.dark .directory-table {
+    background: #192f42;
+    color: #e5f2f5;
+    border-color: #365064;
+}
+
+
+  /* Directory Responsive*/
+
+@media (max-width: 800px) {
+    .directory-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .directory-filters {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .directory-filters h3 {
+        width: 100%;
+    }
+
+    .directory-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .directory-toolbar label {
+        min-width: 100%;
+    }
+
+    .directory {
+        padding: 24px 16px;
+    }
+}

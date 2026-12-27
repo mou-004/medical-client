@@ -1,0 +1,250 @@
+
+:root {
+    --client-ink: #0f172a;
+    --client-blue: #2563eb;
+    --client-line: #e2e8f0;
+}
+
+body {
+    font-size: 15px;
+}
+
+header {
+    gap: 20px;
+    padding: 14px max(24px, calc((100vw - 1280px) / 2));
+    min-height: 76px;
+}
+
+header nav {
+    gap: 22px;
+}
+
+header .brand {
+    white-space: nowrap;
+    font-size: 22px;
+}
+
+header .auth-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+main:not(.rf-auth) {
+    max-width: 1280px;
+}
+
+button,
+.btn {
+    font-weight: 650;
+    transition: background .18s, box-shadow .18s;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 3px;
+}
+
+.rf-auth {
+    max-width: 1060px;
+    margin: 32px auto;
+    grid-template-columns: 1fr 1fr;
+    min-height: 0;
+}
+
+.rf-auth-content {
+    padding: 32px 48px;
+}
+
+.rf-auth-content form {
+    max-width: 440px;
+    gap: 10px;
+}
+
+.rf-auth-photo {
+    min-height: 540px;
+}
+
+.rf-auth-photo img {
+    object-position: 50% 18%;
+}
+
+.rf-auth h1 {
+    font-size: 32px;
+}
+
+.rf-auth input:not([type=radio]) {
+    width: 100%;
+    min-width: 0;
+}
+
+.rf-password button {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+}
+
+.rf-roles label {
+    min-height: 52px;
+}
+
+.rf-or {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.rf-or:before,
+.rf-or:after {
+    content: '';
+    height: 1px;
+    background: var(--rf-border);
+    flex: 1;
+}
+
+.rf-about-hero {
+    gap: 36px;
+}
+
+.rf-about-hero img {
+    height: 360px;
+}
+
+.rf-values article {
+    border-radius: 16px;
+}
+
+.dashboard {
+    grid-template-columns: 250px minmax(0, 1fr);
+}
+
+.dashboard aside {
+    padding: 28px 20px;
+}
+
+.dashboard main {
+    padding: 32px;
+    max-width: none;
+}
+
+.records article {
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #0f172a06;
+}
+
+.portrait {
+    height: 210px;
+}
+
+.portrait img {
+    object-position: center 25%;
+}
+
+.grid article {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.grid article h3,
+.grid article p {
+    margin: 0;
+}
+
+.grid article .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+footer {
+    padding: 32px max(24px, calc((100vw - 1280px) / 2));
+}
+
+.client-footer-links {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.client-footer-links a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    header {
+        padding: 14px 20px;
+    }
+
+    header nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .rf-auth-content {
+        padding: 28px;
+    }
+
+    .dashboard {
+        grid-template-columns: 190px minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .rf-auth {
+        grid-template-columns: 1fr;
+        margin: 16px auto;
+        width: calc(100% - 24px);
+    }
+
+    .rf-auth-photo {
+        min-height: 240px;
+    }
+
+    .rf-auth-content {
+        padding: 24px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard main {
+        padding: 20px;
+    }
+
+    .rf-about-hero img {
+        height: 250px;
+    }
+
+    header .brand {
+        font-size: 18px;
+    }
+
+    header nav {
+        justify-content: flex-start;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+
+    header nav a {
+        white-space: nowrap;
+    }
+
+    .portrait {
+        height: 190px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *:before,
+    *:after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
