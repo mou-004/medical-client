@@ -4,9 +4,9 @@ A modern, responsive healthcare appointment and management platform built with R
 
 ## 🌐 Live Demo
 
-**Live Website:** [Add Your Deployed Website URL]
+**Live Website:** https://medical-client-4uhl.onrender.com
 
-**Backend API:** [Add Your Backend API URL]
+
 
 ## 🚀 Project Overview
 
